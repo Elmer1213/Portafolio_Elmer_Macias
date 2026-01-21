@@ -1,0 +1,19 @@
+# Node modules (si usas Node.js en futuro)
+node_modules/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.log
+*.swp
+
+# IDEs
+.vscode/
+.idea/
+
+# Archivos sensibles
+.env
+config.php
